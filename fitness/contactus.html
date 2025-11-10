@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Website</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    .contact-section {
+        font-family: "Poppins", sans-serif;
+        color: #333;
+        padding: 20px;
+        background: #fff;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      
+      .contact-hero img {
+        width: 100%;
+        border-radius: 8px;
+        object-fit: cover;
+      }
+      
+      /* Address & Social Section */
+      .contact-info {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        margin: 30px 0;
+        gap: 20px;
+      }
+      
+      .address, .social {
+        flex: 1 1 300px;
+      }
+      
+      .social-icons {
+        display: flex;
+        gap: 10px;
+        margin-top: 10px;
+      }
+      
+      .social-icons a {
+        color: #e94b6e;
+        font-size: 1.4rem;
+        transition: 0.3s;
+      }
+      
+      .social-icons a:hover {
+        color: #ff6b88;
+      }
+      
+      /* Help Section */
+      .help-section {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        background: #fafafa;
+        border-radius: 10px;
+        padding: 20px;
+        gap: 20px;
+      }
+      
+      .help-text {
+        flex: 1 1 300px;
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+      
+      .help-image img {
+        width: 100%;
+        max-width: 400px;
+        border-radius: 10px;
+        object-fit: cover;
+      }
+      
+      /* Footer Info */
+      .footer-info {
+        text-align: center;
+        margin-top: 40px;
+      }
+      
+      .footer-info h3 {
+        color: #e94b6e;
+        font-size: 1.4rem;
+        margin-bottom: 10px;
+      }
+      
+      .footer-info p {
+        color: #555;
+        line-height: 1.6;
+        max-width: 800px;
+        margin: 10px auto;
+      }
+      
+      /* Responsive Styles */
+      @media (max-width: 768px) {
+        .contact-info {
+          flex-direction: column;
+          text-align: center;
+        }
+      
+        .help-section {
+          flex-direction: column-reverse;
+          text-align: center;
+        }
+      
+        .help-image img {
+          max-width: 100%;
+        }
+      }
+      
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="images/Gympossible _ Snapchat 1.png" alt="Fitness Logo">
+      <span>FITNESS CORE</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="tracking.html">Tracking</a></li>
+        <li><a href="subscription.html">Subscriptions</a></li>
+        <li><a href="blog.html">Blogs</a></li>
+        <li><a href="contactus.html">Contact us</a></li>
+      </ul>
+    </nav>
+    <button class="register-btn">Register</button>
+    <div class="user-icons" style="display:none; position: relative;">
+      <img src="images/master.png" alt="User Photo" id="userPhoto" style="width:40px; height:40px; border-radius:50%; cursor:pointer;">
+      <i class="fas fa-heart" style="cursor:pointer;" onclick="window.location.href='heart.html'"></i>
+      <i class="fas fa-bell" style="cursor:pointer;" onclick="showNotification()"></i>
+
+    
+      <!-- Dropdown menu -->
+      <div id="userDropdown" style="display:none; position:absolute; top:50px; right:0; background:#fff; border-radius:8px; box-shadow: 0 2px 8px rgba(0,0,0,0.2); width:220px; font-size:14px; z-index:1100; padding:10px 0;">
+        <ul style="list-style:none; padding:0; margin:0;">
+          <li style="padding:10px 20px; cursor:pointer;">My Accounts</li>
+          <li><hr style="margin:0; border-color:#ccc;"></li>
+          <li style="padding:10px 20px; cursor:pointer;" onclick="window.location.href='mypersonal.html'">Personal Information</li>
+
+          <li style="padding:10px 20px; cursor:pointer;"onclick="window.location.href='myprogram.html'">My Program</li>
+          <li style="padding:10px 20px; cursor:pointer;"onclick="window.location.href='passwordmanager.html'">Password Manager</li>
+          <li style="padding:10px 20px; cursor:pointer; color:red;"onclick="window.location.href='logout.html'">Logout</li>
+        </ul>
+      </div>
+    </div>
+    
+    
+  </header>
+  <div class="search">
+    <input type="text" id="programSearch" placeholder="Search programs">
+    <button type="submit"><span>&#128269;</span></button>
+  </div>
+  <div class="menu-toggle" id="menuToggle">&#9776;</div>
+<!-- Contact Section -->
+<section class="contact-section">
+    <div class="contact-hero">
+      <img src="images/AG LOAN CUSTOMER CARE NUMBER@__7586031342__8797784804__@ 2.png" alt="Customer support team">
+    </div>
+  
+    <div class="contact-info">
+      <div class="address">
+        <h3>Address:</h3>
+        <p>123 Creative learn street, Roman City, TX 54321</p>
+      </div>
+  
+      <div class="social">
+        <h3>Follow Us</h3>
+        <p><a href="#">Instagram</a>, <a href="#">Facebook</a></p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-google"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  
+    <div class="help-section">
+      <div class="help-text">
+        <p>📞 Need help? Our trainers are here: <strong>+91-98765 43210</strong></p>
+        <p>💪 Fitness guidance, 24/7 — Call <strong>+91-98765 43210</strong></p>
+        <p>📧 Questions about memberships? Reach us at <strong>+91-98765 43210</strong></p>
+      </div>
+      <div class="help-image">
+        <img src="images/🤝🌟 Community support can be a game-changer in… (1) 1.png" alt="Group fitness">
+      </div>
+    </div>
+  
+    <div class="footer-info">
+      <h3>We’re here to help your Fitness glow!</h3>
+      <p>
+        Have questions about our training, activities, or nutrition advice? Our team is happy to assist you.
+      </p>
+      <p>
+        Our team is always ready to assist you. Whether you’re looking for course recommendations, facing technical issues, or simply want to share your thoughts — we’d love to hear from you.
+      </p>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-column about">
+        <img src="images/Gympossible _ Snapchat 1.png" alt="Logo" class="footer-logo">
+        <strong>About Us</strong>
+        <div>Who We Are<br>Our Mission<br>Our Team<br>Careers</div>
+      </div>
+      <div class="footer-column quicklinks">
+        <strong>Quick Links</strong>
+        <div>Home<br>Classes<br>Pricing<br>Blog</div>
+      </div>
+      <div class="footer-column feature">
+        <strong>Feature</strong>
+        <div>HIIT<br>Strength Training<br>Yoga<br>Cycling</div>
+      </div>
+      <div class="footer-column contact">
+        <strong>Contact & Social</strong>
+        <div>
+          123 Lake Street, Chennai, TN<br>
+          +91 7890-456-888<br>
+          <a href="mailto:fitness@fitnesscenter.com">fitness@fitnesscenter.com</a>
+          <div class="footer-social">
+            <span>Follow Us: </span>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 Fitness center. All rights reserved.</span>
+      <a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a>
+    </div>
+  </footer>
+
+<!-- MODAL CODE ADDED JUST BEFORE </body> -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-popup modal-flex">
+    <div class="modal-content">
+      <span class="close-modal" id="closeModal">&times;</span>
+      <h2>Register Free !</h2>
+      <form class="login-form">
+        <input type="email" placeholder="Enter your e-mail" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="login-btn">Login</button>
+        <div id="login-success" style="display:none; color:green; font-weight:bold; text-align:center; margin-top:15px;">
+          Login successful!
+        </div>
+      </form>
+      
+      <div class="options-row">
+        <a href="#">Forget your password?</a>
+      </div>
+      <hr>
+      <div class="signup-social">
+        <span>Sign Up Using</span>
+        <div class="social-icons">
+          <button class="google-btn"></button>
+          <button class="facebook-btn"></button>
+          <button class="instagram-btn"></button>
+          <button class="twitter-btn"></button>
+        </div>
+      </div>
+      <div class="account-row">
+        <span>Don't have an account? <a href="#">Create New Account</a></span>
+      </div>
+    </div>
+    <div class="modal-image">
+      <img src="images/Newwomanintheshop_com💋 (@newwomanintheshop) •… 1.png" alt="Fitness Image"/>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Responsive navigation toggle
+  document.getElementById('menuToggle').addEventListener('click', function(){
+    const nav = document.querySelector('nav');
+    nav.classList.toggle('open');
+  });
+
+  // Register modal open/close
+  document.querySelector('.register-btn').onclick = function() {
+    document.getElementById('modalOverlay').style.display = 'flex';
+  };
+  document.getElementById('closeModal').onclick = function() {
+    document.getElementById('modalOverlay').style.display = 'none';
+  };
+  // Optional: Close by clicking outside modal
+  document.getElementById('modalOverlay').onclick = function(e) {
+    if (e.target === this) this.style.display = 'none';
+  };
+
+  
+// LOGIN action logic
+document.querySelector('.login-form').onsubmit = function(e) {
+  e.preventDefault();
+  document.getElementById('login-success').style.display = 'block';
+
+  // Hide register button and show user icons after delay
+  setTimeout(function() {
+    document.getElementById('modalOverlay').style.display = 'none';
+    document.querySelector('.register-btn').style.display = 'none';
+    document.querySelector('.user-icons').style.display = 'inline-block';
+    document.getElementById('login-success').style.display = 'none';
+  }, 1800); // Message visible for 1.8 seconds
+};
+
+document.getElementById('userPhoto').onclick = function() {
+  const dropdown = document.getElementById('userDropdown');
+  dropdown.style.display = dropdown.style.display === 'block' ? 'none' : 'block';
+};
+
+// Optional: Close dropdown if clicked outside
+document.addEventListener('click', function(event) {
+  const dropdown = document.getElementById('userDropdown');
+  const userPhoto = document.getElementById('userPhoto');
+  if (!userPhoto.contains(event.target) && !dropdown.contains(event.target)) {
+    dropdown.style.display = 'none';
+  }
+});
+
+function showNotification() {
+  alert("Program Notification Messages\n\n1. New Program Available\nNew Program Alert!\n\"Advanced Fitness Techniques\" is now live. Start Learning the latest in worldwide and user flows today.");
+}
+
+</script>
+</body>
+</html>
+
+  
